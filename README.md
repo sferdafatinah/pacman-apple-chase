@@ -81,5 +81,5 @@ Proyek Semester 1 **Program Studi Sistem Informasi, Universitas Internasional Ba
 | :---: | :---: | :--- | :--- |
 | 1 | 2431182 | **Siti Ferda Fatinah Sessu** | Pengembangan penuh seluruh kode dan logika permainan (`game.py`) menggunakan Python & Pygame, meliputi pergerakan & animasi Pac-Man 4 arah, AI pengejaran ghost, deteksi tabrakan, sistem skor & progresi level, serta integrasi aset visual dan efek suara. |
 | 2 | 2431073 | **Raja Nabila Putri** | Perancangan dan penyediaan seluruh aset visual & audio permainan (sprite Pac-Man 4 arah, ghost, apel, latar belakang, serta efek suara di folder `asset/`). |
-| 3 | [Isi NPM] | **Rienda Syifa Amelia** | Anggota tim (dukungan konsep & dokumentasi proyek). |
+| 3 | 2431115 | **Rienda Syifa Amelia** | Anggota tim (dukungan konsep & dokumentasi proyek). |
 
