@@ -1,4 +1,4 @@
-# 🍎 PacApple — Pac-Man: Apple Chase
+# PacApple — Pac-Man: Apple Chase
 
 Game arcade 2D berbasis **Python** dan **Pygame** yang merupakan modifikasi dari permainan klasik Pac-Man. Dalam **Pac-Man: Apple Chase** (*PacApple*), kamu mengendalikan Pac-Man di latar langit cerah untuk memakan seluruh apel yang tersebar sambil menghindari kejaran hantu (*ghost*).
 
