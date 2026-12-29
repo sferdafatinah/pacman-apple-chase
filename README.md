@@ -5,6 +5,14 @@ Game arcade 2D berbasis **Python** dan **Pygame** yang merupakan modifikasi dari
 > 🎮 **Mainkan Langsung di Browser (Live Demo):** [https://sferdafatinah.github.io/pacman-apple-chase/](https://sferdafatinah.github.io/pacman-apple-chase/)  
 > *(Versi web HTML5 Canvas pada branch `gh-pages` menggunakan aset yang sama, sementara branch `main` mempertahankan kode asli Python/Pygame.)*
 
+## Versi Web (Playable di Browser)
+
+Agar permainan ini bisa langsung dicoba tanpa perlu menginstal Python dan Pygame di lokal, ditambahkan **versi web interaktif** menggunakan **HTML5 Canvas, CSS, dan JavaScript** yang di-deploy melalui **GitHub Pages** pada branch terpisah (`gh-pages`).
+
+- **Mainkan langsung:** [https://sferdafatinah.github.io/pacman-apple-chase/](https://sferdafatinah.github.io/pacman-apple-chase/)
+- **Tetap mempertahankan kode asli:** Branch `main` berisi file proyek asli Semester 1 (`game.py` & `asset/`) tanpa modifikasi kode, sedangkan branch `gh-pages` menampung versi web-nya menggunakan aset sprite yang sama (dengan audio dikompresi ke `.m4a` agar ringan di browser).
+- **Penyesuaian untuk browser:** Dilengkapi layar mulai & *Game Over*, penyimpanan *Best Score* lokal di browser, tombol jeda (`P` / `Spasi`), tombol mute audio (`M`), dukungan tombol `WASD`, serta D-Pad dan *swipe* layar sentuh agar nyaman dimainkan di HP maupun laptop.
+
 ## Fitur Utama
 
 - **Animasi Pac-Man 4 Arah**: Sprite Pac-Man berganti animasi secara berkala untuk arah atas, bawah, kiri, dan kanan.
@@ -71,8 +79,8 @@ pacman-apple-chase/
 
 ## Teknologi
 
-- [Python](https://www.python.org/)
-- [Pygame](https://www.pygame.org/)
+- **Versi Desktop (Asli — branch `main`):** [Python](https://www.python.org/), [Pygame](https://www.pygame.org/)
+- **Versi Web (Live Demo — branch `gh-pages`):** HTML5 Canvas, CSS, JavaScript, GitHub Pages
 
 ---
 
@@ -82,7 +90,7 @@ Proyek Semester 1 **Program Studi Sistem Informasi, Universitas Internasional Ba
 
 | No | NPM | Nama | Peran & Kontribusi Utama |
 | :---: | :---: | :--- | :--- |
-| 1 | 2431182 | **Siti Ferda Fatinah Sessu** | Pengembangan penuh seluruh kode dan logika permainan (`game.py`) menggunakan Python & Pygame, meliputi pergerakan & animasi Pac-Man 4 arah, AI pengejaran ghost, deteksi tabrakan, sistem skor & progresi level, serta integrasi aset visual dan efek suara. |
+| 1 | 2431182 | **Siti Ferda Fatinah Sessu** | Pengembangan penuh seluruh kode dan logika permainan (`game.py`) menggunakan Python & Pygame (pergerakan & animasi Pac-Man 4 arah, AI pengejaran ghost, deteksi tabrakan, sistem skor & progresi level, integrasi aset & audio), serta penambahan versi web (HTML5 Canvas & JavaScript) pada branch `gh-pages` agar permainan dapat langsung dimainkan di browser melalui GitHub Pages. |
 | 2 | 2431073 | **Raja Nabila Putri** | Perancangan dan penyediaan seluruh aset visual & audio permainan (sprite Pac-Man 4 arah, ghost, apel, latar belakang, serta efek suara di folder `asset/`). |
 | 3 | 2431115 | **Rienda Syifa Amelia** | Anggota tim (dukungan konsep & dokumentasi proyek). |
 
