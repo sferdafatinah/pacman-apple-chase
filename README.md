@@ -1,0 +1,72 @@
+# 🍎 PacApple — Pac-Man: Apple Chase
+
+Game arcade 2D berbasis **Python** dan **Pygame** yang merupakan modifikasi dari permainan klasik Pac-Man. Dalam **Pac-Man: Apple Chase** (*PacApple*), kamu mengendalikan Pac-Man di latar langit cerah untuk memakan seluruh apel yang tersebar sambil menghindari kejaran hantu (*ghost*).
+
+## Fitur Utama
+
+- **Animasi Pac-Man 4 Arah**: Sprite Pac-Man berganti animasi secara berkala untuk arah atas, bawah, kiri, dan kanan.
+- **Sistem Skor & Level Progresif**: Setiap apel yang dimakan menambah skor. Saat semua apel habis, game otomatis naik ke level berikutnya dengan jumlah apel lebih banyak (`10 + level × 2`) serta kecepatan Pac-Man dan hantu yang meningkat.
+- **Kejaran Ghost (AI Sederhana)**: Hantu terus mengejar posisi Pac-Man; permainan berakhir (*Game Over*) jika bertabrakan dengan hantu.
+- **Efek Suara**: Dilengkapi audio (`sound_effect.wav`) saat permainan dimulai.
+
+## Kontrol Permainan
+
+| Tombol | Aksi |
+| --- | --- |
+| `↑` (Up Arrow) | Gerakkan Pac-Man ke atas |
+| `↓` (Down Arrow) | Gerakkan Pac-Man ke bawah |
+| `←` (Left Arrow) | Gerakkan Pac-Man ke kiri |
+| `→` (Right Arrow) | Gerakkan Pac-Man ke kanan |
+
+## Struktur Proyek
+
+```text
+pacman-apple-chase/
+├── asset/
+│   ├── apel.png
+│   ├── background.png
+│   ├── ghost.png
+│   ├── pacman_down_1.png
+│   ├── pacman_down_2.png
+│   ├── pacman_left_1.png
+│   ├── pacman_left_2.png
+│   ├── pacman_right_1.png
+│   ├── pacman_right_2.png
+│   ├── pacman_up_1.png
+│   ├── pacman_up_2.png
+│   └── sound_effect.wav
+├── game.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## Cara Menjalankan
+
+### Prasyarat
+- Python 3.x
+
+### Langkah-langkah
+
+1. **Clone repository ini:**
+   ```bash
+   git clone https://github.com/sferdafatinah/pacman-apple-chase.git
+   cd pacman-apple-chase
+   ```
+
+2. **Install dependensi:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Jalankan game:**
+   ```bash
+   python game.py
+   ```
+
+> **Catatan:** Jalankan perintah `python game.py` dari folder root proyek agar file gambar di dalam folder `asset/` dapat dimuat. Jika proyek disimpan di luar `C:\pycharm\game`, sesuaikan path `sound_effect.wav` pada baris 13 di `game.py`.
+
+## Teknologi
+
+- [Python](https://www.python.org/)
+- [Pygame](https://www.pygame.org/)
