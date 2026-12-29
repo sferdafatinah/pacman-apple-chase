@@ -2,6 +2,9 @@
 
 Game arcade 2D berbasis **Python** dan **Pygame** yang merupakan modifikasi dari permainan klasik Pac-Man. Dalam **Pac-Man: Apple Chase** (*PacApple*), kamu mengendalikan Pac-Man di latar langit cerah untuk memakan seluruh apel yang tersebar sambil menghindari kejaran hantu (*ghost*).
 
+> 🎮 **Mainkan Langsung di Browser (Live Demo):** [https://sferdafatinah.github.io/pacman-apple-chase/](https://sferdafatinah.github.io/pacman-apple-chase/)  
+> *(Versi web HTML5 Canvas pada branch `gh-pages` menggunakan aset yang sama, sementara branch `main` mempertahankan kode asli Python/Pygame.)*
+
 ## Fitur Utama
 
 - **Animasi Pac-Man 4 Arah**: Sprite Pac-Man berganti animasi secara berkala untuk arah atas, bawah, kiri, dan kanan.
