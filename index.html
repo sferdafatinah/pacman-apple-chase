@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>PacApple — Pac-Man: Apple Chase</title>
+  <meta name="description" content="Mainkan PacApple (Pac-Man: Apple Chase) langsung di browser! Game arcade 2D modifikasi Pac-Man makan apel sambil menghindari kejaran ghost." />
+  <link rel="icon" type="image/png" href="asset/apel.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <img src="asset/apel.png" alt="PacApple icon" class="brand-icon" width="34" height="34" />
+        <div>
+          <h1 class="brand-title">PacApple</h1>
+          <p class="brand-subtitle">Pac-Man: Apple Chase</p>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="stat-pill" title="Skor Terbaik">
+          <span class="stat-label">Best</span>
+          <strong id="bestScoreDisplay">0</strong>
+        </div>
+        <button id="soundBtn" class="icon-btn" type="button" aria-label="Toggle Audio" title="Suara (M)">
+          🔊 <span>Audio</span>
+        </button>
+        <button id="pauseBtn" class="icon-btn" type="button" aria-label="Jeda Permainan" title="Jeda (P / Spasi)" disabled>
+          ⏸ <span>Jeda</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="stage-card">
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="600" height="400" aria-label="Kanvas Permainan PacApple"></canvas>
+
+        <!-- Start Overlay -->
+        <div id="startOverlay" class="overlay">
+          <div class="overlay-card">
+            <div class="overlay-sprites" aria-hidden="true">
+              <img src="asset/pacman_right_1.png" alt="" width="44" height="44" />
+              <img src="asset/apel.png" alt="" width="30" height="30" />
+              <img src="asset/ghost.png" alt="" width="44" height="44" />
+            </div>
+            <h2>Pac-Man: Apple Chase</h2>
+            <p class="overlay-desc">
+              Makan seluruh apel untuk naik level dan hindari kejaran ghost. Semakin tinggi level, permainan semakin cepat!
+            </p>
+            <button id="startBtn" class="primary-btn" type="button">▶ Mulai Main</button>
+            <p class="overlay-hint">Tekan <strong>Panah</strong> / <strong>WASD</strong> / <strong>Spasi</strong> atau gunakan D-Pad</p>
+          </div>
+        </div>
+
+        <!-- Pause Overlay -->
+        <div id="pauseOverlay" class="overlay hidden">
+          <div class="overlay-card compact">
+            <h2>Permainan Dijeda</h2>
+            <div class="btn-row">
+              <button id="resumeBtn" class="primary-btn" type="button">▶ Lanjutkan</button>
+              <button id="pauseRestartBtn" class="secondary-btn" type="button">↻ Ulangi</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Game Over Overlay -->
+        <div id="gameOverOverlay" class="overlay hidden">
+          <div class="overlay-card">
+            <span id="newBestBadge" class="badge hidden">✨ Rekor Baru!</span>
+            <h2>Game Over!</h2>
+            <p class="overlay-desc">Kamu tertangkap ghost. Coba pecahkan skormu lagi!</p>
+            <div class="score-grid">
+              <div class="score-box">
+                <span>Skor</span>
+                <strong id="finalScore">0</strong>
+              </div>
+              <div class="score-box">
+                <span>Level</span>
+                <strong id="finalLevel">1</strong>
+              </div>
+              <div class="score-box">
+                <span>Terbaik</span>
+                <strong id="finalBest">0</strong>
+              </div>
+            </div>
+            <button id="restartBtn" class="primary-btn" type="button">↻ Main Lagi</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Touch / Click D-Pad -->
+      <div class="dpad-area">
+        <div class="dpad" role="group" aria-label="Kontrol Arah">
+          <button class="dpad-btn up" data-dir="UP" type="button" aria-label="Atas">▲</button>
+          <button class="dpad-btn left" data-dir="LEFT" type="button" aria-label="Kiri">◀</button>
+          <button class="dpad-btn right" data-dir="RIGHT" type="button" aria-label="Kanan">▶</button>
+          <button class="dpad-btn down" data-dir="DOWN" type="button" aria-label="Bawah">▼</button>
+        </div>
+        <div class="legend">
+          <span><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> atau <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Bergerak</span>
+          <span><kbd>P</kbd> / <kbd>Spasi</kbd> Jeda</span>
+          <span><kbd>M</kbd> Audio</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>
+        Proyek Semester 1 <strong>Teknik Pemrograman</strong> — Program Studi Sistem Informasi, Universitas Internasional Batam (2024)
+      </p>
+      <a
+        href="https://github.com/sferdafatinah/pacman-apple-chase"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="repo-link"
+      >
+        Lihat Source Code Python/Pygame di GitHub ↗
+      </a>
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
