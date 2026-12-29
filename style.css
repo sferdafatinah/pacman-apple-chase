@@ -398,26 +398,6 @@ body {
   border-radius: 6px;
 }
 
-.footer {
-  text-align: center;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding-bottom: 4px;
-}
-
-.repo-link {
-  color: var(--accent-blue);
-  text-decoration: none;
-  font-weight: 600;
-}
-
-.repo-link:hover {
-  text-decoration: underline;
-}
-
 @media (max-width: 560px) {
   body {
     padding: 12px 10px;
