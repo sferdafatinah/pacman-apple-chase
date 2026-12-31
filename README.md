@@ -13,6 +13,31 @@ Agar permainan ini bisa langsung dicoba tanpa perlu menginstal Python dan Pygame
 - **Tetap mempertahankan kode asli:** Branch `main` berisi file proyek asli Semester 1 (`game.py` & `asset/`) tanpa modifikasi kode, sedangkan branch `gh-pages` menampung versi web-nya menggunakan aset sprite yang sama (dengan audio dikompresi ke `.m4a` agar ringan di browser).
 - **Penyesuaian untuk browser:** Dilengkapi layar mulai & *Game Over*, penyimpanan *Best Score* lokal di browser, tombol jeda (`P` / `Spasi`), tombol mute audio (`M`), dukungan tombol `WASD`, serta D-Pad dan *swipe* layar sentuh agar nyaman dimainkan di HP maupun laptop.
 
+## Arsitektur & Alur Permainan
+
+```mermaid
+flowchart LR
+    subgraph Versi["Dua Versi Proyek"]
+        PY["Branch main: Python + Pygame (game.py)"]
+        WEB["Branch gh-pages: HTML5 Canvas + JS (GitHub Pages)"]
+    end
+
+    subgraph Loop["Alur Game Loop (60 FPS)"]
+        IN["Input Arah (Panah / WASD / D-Pad)"] --> MOVE["Gerak Pac-Man & AI Kejar Ghost"]
+        MOVE --> HIT{"Tabrakan dengan Ghost?"}
+        HIT -->|"Ya"| OVER["Game Over"]
+        HIT -->|"Tidak"| EAT{"Makan Apel?"}
+        EAT -->|"Ya"| SCORE["Skor +1"]
+        EAT -->|"Tidak"| MOVE
+        SCORE --> ALL{"Semua Apel Habis?"}
+        ALL -->|"Ya"| LVL["Naik Level (+Kecepatan & +Apel)"] --> MOVE
+        ALL -->|"Tidak"| MOVE
+    end
+
+    PY --> IN
+    WEB --> IN
+```
+
 ## Fitur Utama
 
 - **Animasi Pac-Man 4 Arah**: Sprite Pac-Man berganti animasi secara berkala untuk arah atas, bawah, kiri, dan kanan.
